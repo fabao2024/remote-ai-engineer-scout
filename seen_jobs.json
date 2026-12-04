@@ -126,10 +126,10 @@
     "role": "AI Senior Engineer (Vision)"
   },
   "https://job-boards.greenhouse.io/able/jobs/8538789002": {
-    "appearances": 1,
+    "appearances": 2,
     "company": "Able",
     "first_seen": "2026-10-16",
-    "last_seen": "2026-10-16",
+    "last_seen": "2026-12-04",
     "role": "Principal AI Engineer"
   },
   "https://job-boards.greenhouse.io/arionkoder/jobs/5470073008": {
@@ -168,10 +168,10 @@
     "role": "5"
   },
   "https://job-boards.greenhouse.io/coderoad/jobs/4406476009": {
-    "appearances": 1,
+    "appearances": 2,
     "company": "CodeRoad",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-10-19",
+    "last_seen": "2026-12-04",
     "role": "Agentic AI Engineer (Req 4406476009)"
   },
   "https://job-boards.greenhouse.io/coderoad/jobs/4414020009": {
@@ -187,6 +187,13 @@
     "first_seen": "2026-11-09",
     "last_seen": "2026-12-01",
     "role": "Senior Machine Learning Engineer, CX Intelligence (Multi-Agent & LLMs)"
+  },
+  "https://job-boards.greenhouse.io/enumerate/jobs/4471039009": {
+    "appearances": 1,
+    "company": "Enumerate",
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "role": "Full Stack AI Engineer"
   },
   "https://job-boards.greenhouse.io/factored/jobs/4514946008": {
     "appearances": 2,
