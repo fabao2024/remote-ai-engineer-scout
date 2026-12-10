@@ -2,205 +2,234 @@
 
 ## Tabela Resumo Executiva
 
+A tabela abaixo consolida as posições remotas de Engenharia de IA Aplicada (Applied AI / LLM / GenAI Engineer) abertas e ativas recentemente (até 2 a 3 semanas de publicação), com contratação confirmada para profissionais residentes no Brasil, seja por escopo global (*Worldwide*), elegibilidade regional para a América Latina (LATAM) ou contratação direta em território brasileiro. 
+
+A ordenação segue estritamente a ordem **crescente** de **Dias Aberto** (da vaga mais recente para a mais antiga):
+
 | Dias Aberto | Cargo | Empresa | Local / Elegibilidade | Remuneração Estimada | Link / Aplicação |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 14 | AI Engineer | AB InBev / BEES | Remoto (Brasil / Polo Campinas-SP e Nacional) | R$ 180.000 – R$ 288.000 / ano + Bônus e Benefícios CLT | [Candidatar-se (Greenhouse)](https://job-boards.greenhouse.io/abinbev/jobs/8868234002) |
+| **14** | Senior AI Platform Engineer | Wellhub (Gympass) | Remoto (Brasil) | R$ 22.000 – R$ 28.000 / mês (CLT) + Ações | [Wellhub ATS Greenhouse](http://job-boards.greenhouse.io/gympass/jobs/8539560002) [10] |
 
 ---
 
 ## Market Snapshot
 
-O mercado internacional de engenharia de software atravessa uma profunda reconfiguração impulsionada pela maturação dos modelos fundacionais de inteligência artificial. Entre 2023 e 2024, a euforia inicial em torno de modelos de linguagem de grande porte (*Large Language Models* – LLMs) manifestou-se predominantemente em protótipos de viabilidade, aplicações baseadas em invólucros elementares (*wrappers*) de APIs proprietárias e pipelines rudimentares de Geração Aumentada por Recuperação (*Retrieval-Augmented Generation* – RAG) baseados em fatiamento ingênuo de texto. No cenário corrente, todavia, o mercado corporativo global atingiu um patamar de maturidade produtiva rigorosa: a demanda corporativa migrou expressivamente da experimentação em cadernos interativos (Jupyter Notebooks) para sistemas distribuídos de alta disponibilidade, governança estrita de dados, orquestração agêntica determinística e controle econômico de inferência (*token economics*).
+O mercado de contratação remota internacional para Engenheiros de IA Aplicada (*Applied AI Engineers*) passa por um momento de maturação profunda. Observa-se o esgotamento do ciclo de experimentação baseado em protótipos superficiais (simples *wrappers* de APIs com chamadas síncronas a LLMs) e a transição definitiva para sistemas agênticos robustos, orquestração de ferramentas via **Model Context Protocol (MCP)**, automação de fluxos de avaliação contínua (*LLM-as-a-judge* e *regression testing*) e infraestruturas escaláveis de RAG (*Retrieval-Augmented Generation*) híbrido e contextual [16, 17].
 
-Nesse novo ciclo, o papel do **Applied AI Engineer** (Engenheiro de IA Aplicada) consolidou-se como uma disciplina autônoma e distinta tanto do Cientista de Dados clássico quanto do Engenheiro de Machine Learning tradicional. Enquanto o cientista de dados dedica-se historicamente ao treinamento estatístico, modelagem matemática e ajuste fino de arquiteturas profundas em PyTorch ou TensorFlow, o Engenheiro de IA Aplicada atua no cruzamento da engenharia de software de sistemas distribuídos com a inferência probabilística dos modelos fundacionais. Esse profissional é responsável por transformar capacidades de raciocínio de ponta (como as das famílias Claude 3.5/3.7 da Anthropic, GPT-4o da OpenAI ou Gemini 2.0 da Google) em produtos industriais escaláveis, resilientes a falhas, com baixa latência e integrados a bancos de dados transacionais, filas assíncronas e interfaces ricas.
-
-Para o ecossistema brasileiro de tecnologia, essa transição descortina uma janela histórica de oportunidades. As organizações sediadas nos Estados Unidos, Canadá e Europa enfrentam uma escassez severa de profissionais seniores capazes de conceber e manter arquiteturas agênticas complexas em escala, ao passo que os custos operacionais em polos como o Vale do Silício, Seattle e Nova York permanecem proibitivos. O Brasil destaca-se como o polo predileto de expansão internacional e *nearshoring* técnico pelas seguintes razões estruturais:
-
-1. **Alinhamento de Fuso Horário Natural (BRT / UTC-3):** O Horário de Brasília proporciona uma sobreposição de 4 a 7 horas úteis diárias com o horário da Costa Leste dos Estados Unidos (*Eastern Standard Time* – EST, UTC-5) e de 3 a 5 horas com a Costa Oeste (*Pacific Standard Time* – PST, UTC-8). Essa paridade temporal elimina os atritos de sincronia e atrasos comunicacionais típicos de equipes offshore localizadas no Sudeste Asiático ou Leste Europeu.
-2. **Robustez de Engenharia de Sistemas e Fintech:** O mercado brasileiro ostenta um dos ecossistemas de serviços financeiros e pagamentos em tempo real mais sofisticados do globo (exemplificado pelo Pix e pelo ecossistema de Open Finance Brasil). Desenvolvedores brasileiros trazem ampla maturidade em sistemas distribuídos, arquitetura orientada a microsserviços, alta concorrência em Go e Python, e tolerância a falhas — exatamente as bases operacionais demandadas para ancorar modelos probabilísticos não-determinísticos em regras de negócio invioláveis.
-3. **Eficiência de Custo para Empregadores com Alavancagem Líquida Elevada para Engenheiros:** Enquanto salários de engenharia de IA sênior nos Estados Unidos frequentemente superam US$ 250.000 a US$ 350.000 anuais, faixas salariais internacionais entre US$ 70.000 e US$ 160.000 anuais conferem economia substancial aos empregadores globais, ao mesmo tempo em que proporcionam ao profissional brasileiro rendimentos líquidos extraordinários (frequentemente entre R$ 30.000 e R$ 75.000 mensais via modelos de exportação de serviços PJ).
+Para os profissionais brasileiros que operam a partir do Brasil, o cenário apresenta vantagens estruturais competitivas:
+1. **Prêmio Salarial Substancial:** A remuneração em dólares (USD) paga por empresas norte-americanas e globais confere um diferencial financeiro de 15% a 50% acima das médias de Engenharia de Software convencional, permitindo que engenheiros sêniores faturem entre US$ 6.000 e US$ 10.000 mensais (equivalente a R$ 33.000 a R$ 60.000 brutos), enquanto posições de liderança técnica e Staff ultrapassam US$ 12.000 mensais [16, 18].
+2. **Alinhamento de Fuso Horário Perfeito:** O horário oficial de Brasília (BRT, UTC-3) concede uma sobreposição quase integral de 6 a 8 horas diárias com o fuso da Costa Leste americana (ET, UTC-5/UTC-4) e 4 a 5 horas de sincronicidade com a Costa Oeste (PT, UTC-8/UTC-7), superando concorrentes do Leste Europeu e da Ásia em velocidade de iteração, suporte a incidentes em tempo real e participação ativa em cerimônias de desenvolvimento [19].
+3. **Maturidade das Estruturas B2B / PJ:** A proliferação de plataformas globais de conformidade (como Deel, Remote e Ontop), combinada com as regras de desoneração tributária para exportação de serviços no Brasil (isenção de PIS/COFINS/ISS no Simples Nacional e Lucro Presumido), viabilizou operações corporativas enxutas com alíquotas efetivas de impostos entre 3% e 8%, maximizando a retenção líquida dos profissionais [20, 21].
 
 ---
 
 ## Active Remote Employers
 
-A composição dos contratantes globais que admitem profissionais brasileiros trabalhando integralmente a partir do Brasil distribui-se em quatro categorias fundamentais:
+A demanda atual por Engenheiros de IA Aplicada distribuídos no Brasil divide-se em três perfis corporativos bem delineados, cada qual operando com dinâmicas contratuais, culturas de trabalho e níveis de maturidade técnica particulares:
 
-### 1. Scale-ups e Startups de Produtos Nativos de IA
-Empresas focadas em produtos impulsionados por inteligência artificial onde a IA é o cerne do modelo de negócios. Destacam-se aqui a **Superhuman** [1], pertencente à aliança de produtividade corporativa que integra Grammarly e Coda, redefinindo fluxos de trabalho de e-mail e produtividade por meio de agentes autônomos contextuais; a **Articul8 AI** [10], plataforma corporativa de computação generativa originada na Intel e capitalizada pela DigitalBridge, dedicada a sistemas autônomos de raciocínio de missão crítica; e a **Reflow** [5], empresa especializada em agentes de automação de computadores e fluxos de trabalho avançados via orquestração de navegadores e sistemas operacionais.
+### 1. Startups e Scaleups Globais *AI-Native* (Contratação Direta em Dólares)
+Este grupo reúne empresas cujo produto principal depende de capacidades avançadas de modelos de linguagem e agentes autônomos. Caracterizam-se por processos seletivos altamente técnicos, autonomia operacional extrema, cultura de comunicação assíncrona (*async-first*) e pacotes de remuneração compostos por salários agressivos em USD complementados por participação societária (*equity* via stock options).
+- **Bolt.new by StackBlitz:** Líder absoluta em ambientes de programação autônomos executados dentro de WebContainers diretamente no navegador. Opera com um modelo verdadeiramente global (*Worldwide Remote*), buscando engenheiros capazes de desenhar loops agênticos complexos, gerenciar compressão de contexto e mitigar alucinações de código em tempo real [4].
+- **Paires:** Startup inovadora de automação comercial e relações com investidores institucionais. Destaca-se por adotar uma cultura orientada a resultados assíncronos e por publicar faixas salariais transparentes com destino específico a profissionais no Brasil (US$ 70k a US$ 140k anuais) [1].
+- **TRM Labs:** Referência global no monitoramento e combate a ilícitos financeiros em blockchains e moedas digitais. Mantém engenharia sênior 100% remota no Brasil, conciliando autonomia remota contínua com encontros presenciais trimestrais de pesquisa e desenvolvimento (*R&D work weeks*) integralmente subsidiados pela empresa [8].
+- **Bask Health:** Scaleup de infraestrutura de software em nuvem para telemedicina em rápida expansão, que vem abrindo portas para profissionais da América Latina integrarem modelos fundacionais às esteiras de atendimento médico [6].
 
-### 2. Infraestrutura de Nuvem, Bancos de Dados e Plataformas para Desenvolvedores
-Empresas que desenvolvem a infraestrutura essencial consumida pelo restante da indústria. O principal destaque é a **Supabase** [7], plataforma de código aberto baseada em PostgreSQL e `pgvector`, que opera como uma organização 100% remota com engenheiros distribuídos em mais de 60 países, incluindo múltiplos núcleos no Brasil. Esse segmento investe intensamente em servidores e ferramentas aderentes ao **Model Context Protocol (MCP)** para permitir que agentes executem comandos, interajam com bancos de dados e executem rollbacks de segurança de forma auditada.
+### 2. Consultorias Globais de Tecnologia e Redes de Nearshore
+As consultorias e empresas de alocação técnica atuam como pontes consolidadas entre empresas do mercado norte-americano e os melhores engenheiros da América Latina. Proporcionam contratos de longa duração, estabilidade de alocação em clientes enterprise de grande porte e facilidade de conformidade de folha de pagamento.
+- **CI&T:** Multinacional de tecnologia de origem brasileira listada na Bolsa de Nova York (NYSE). Opera como polo de excelência em inteligência artificial corporativa, abrindo reiteradamente posições remotas no regime formal CLT com planos de carreira claros e benefícios robustos [2, 3].
+- **Truelogic e Nearsure:** Agências especializadas de alocação *nearshore* que posicionam talentos latino-americanos sêniores diretamente em squads integrados nos Estados Unidos, oferecendo faturamento dolarizado e gestão contratual contínua [5, 11].
+- **Parser:** Consultoria boutique com forte presença internacional nas Américas e Europa, direcionada à modernização de arquiteturas em nuvem e agentes inteligentes para sistemas distribuídos [12].
+- **Lifted (Upwork Company):** Divisão institucional da Upwork que aloca engenheiros seniores de IA em projetos enterprise estratégicos, com remuneração por taxa horária em moeda forte [14].
 
-### 3. Fintechs e Análise Especializada de Dados
-Setores altamente regulados onde a acurácia dos modelos e a ausência de alucinações são pré-requisitos absolutos. A **Belvo** [2], plataforma de infraestrutura de dados financeiros e Open Finance líder na América Latina (investida pela Y Combinator), opera com esquadras de inteligência artificial aplicadas distribuídas entre São Paulo, Santa Catarina e a Cidade do México. No segmento de segurança e conformidade, a **TRM Labs** [6] combate fraudes financeiras e rastreia transações ilícitas em redes blockchain, contratando ativamente engenheiros sêniores de IA no Brasil para criar agentes investigativos de correlação forense.
-
-### 4. Conglomerados Corporativos e Firmas de Engenharia Especializada
-Grandes corporações globais e consultorias técnicas avançadas parceiras das principais fornecedoras de modelos. O **AB InBev / Growth Group (BEES)** [12] mobiliza esquadras de IA para otimização de precificação dinâmica, previsão de demanda e assistentes operacionais B2B para milhões de pontos de venda na América Latina. A **Artefact** [15] lidera projetos corporativos de transformação de dados e implantação de IA generativa no Google Cloud (Vertex AI). Já firmas como **Azumo** [8] (membro da Claude Partner Network da Anthropic), **Katapult Labs** [9], **INFUSE** [3], **Acumen** [4], **Muttdata** [13], **DistantJob** [11], **Arena.im** [14] e **Workana Enterprise** [16] operam na alocação de equipes de engenharia de elite para clientes globais sob modelos estruturados de prestação de serviços B2B.
+### 3. Empresas Brasileiras e Multinacionais com Entidade Local
+- **Wellhub (antigo Gympass):** Unicórnio global de bem-estar com fundação brasileira e governança internacional. Recruta engenheiros de plataforma de IA 100% remotos no Brasil para suportar cargas de trabalho corporativas de MLOps e LLMOps [10].
+- **Digibee:** Plataforma iPaaS corporativa conectando sistemas legados a ecossistemas generativos modernos no Brasil e no exterior [13].
+- **Awesome Motive:** Ecossistema que gerencia produtos web utilizados em mais de 30 milhões de sites. Mantém um programa remoto que inclui formalmente benefícios locais adaptados, como seguro saúde privado no Brasil [9].
 
 ---
 
 ## Representative Openings
 
-A seguir, examinam-se detalhadamente as principais oportunidades representativas mapeadas, evidenciando as responsabilidades de produção, especificidades técnicas e exigências contratuais:
+A análise aprofundada dos postos de trabalho mapeados permite compreender em detalhes os requisitos técnicos, modelos de remuneração e responsabilidades práticas inerentes a cada oportunidade:
 
-### 1. Superhuman — AI Engineer (Superhuman Mail)
-* **ATS / Link Oficial:** [Ashby — Requisition b10a5c44](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/b10a5c44-00a5-4887-879f-05c795d5660b) [1]
-* **Escopo e Missão:** O time de inteligência da Superhuman Mail desenvolve agentes de classificação, resumo, redação assistida e extração de ações de e-mails em milissegundos. O profissional projeta pipelines orientados a eventos capazes de lidar com dezenas de milhões de mensagens diárias sob rigidez de privacidade ponta a ponta.
-* **Stack Tecnológico:** Go (Golang), Python, PostgreSQL, Redis, Kubernetes em AWS, banco vetorial TurboPuffer, e roteamento multimodelos (Claude 3.5 Sonnet, GPT-4o e modelos abertos customizados).
-* **Diferenciais:** Exige domínio de desenvolvimento com **Model Context Protocol (MCP)** e construção de *evals* automatizados em esteiras de integração contínua (CI/CD) para prevenção de regressão de qualidade em modelos de linguagem.
-* **Contratação e Localidade:** Totalmente remoto. O descritivo oficial restringe as candidaturas exclusivamente a profissionais residentes na **Argentina, Brasil e México**, formalizado via *Employer of Record* (EOR) com remuneração em padrão internacional (US$ 100.000 a US$ 155.000/ano).
+### 1. Senior Applied AI Engineer — Bolt.new / StackBlitz
+- **Link ATS Direto:** [StackBlitz Greenhouse](https://job-boards.greenhouse.io/stackblitz/jobs/4005254009) [4]
+- **Elegibilidade:** Remoto Global (*Worldwide Remote*, sem qualquer barreira geográfica para o Brasil).
+- **Remuneração:** US$ 130.000 – US$ 160.000 / ano (~US$ 10.800 – US$ 13.300 / mês) + Equity.
+- **Análise Técnica:** O profissional integrará a equipe que desenvolve o Bolt.new, projetando arquiteturas de agentes de software capazes de raciocínio de longo prazo, compressão de contexto e roteamento dinâmico entre múltiplos provedores (Anthropic Claude 3.5 Sonnet, OpenAI GPT-4o, Google Gemini 1.5 Pro). O desafio reside em garantir determinismo, prevenir regressões silenciosas de código e criar suítes automatizadas de avaliação contínua.
 
-### 2. Supabase — AI Platform Engineer
-* **ATS / Link Oficial:** [Ashby — Requisition 3b5d54ca](https://jobs.ashbyhq.com/supabase/3b5d54ca-741b-45ac-bd3f-31605a0d3541) [7]
-* **Escopo e Missão:** Integrar a engenharia de plataforma para criar o runtime de execução de agentes da Supabase. O engenheiro é encarregado de construir filas assíncronas duráveis, mecanismos de execução de ferramentas com reversão atômica de transações (*atomic rollbacks*) e servidores MCP seguros que permitem que agentes interajam diretamente com instâncias PostgreSQL e extensões vetoriais (`pgvector`).
-* **Stack Tecnológico:** Python, PostgreSQL, `pgvector`, TypeScript, Google Cloud Platform (GCP), infraestrutura de dados analíticos e bancos de dados transacionais distribuídos.
-* **Critérios de Qualidade:** Criação de suítes de teste de comportamento (*behavioral assertions*), juízes automatizados baseados em LLMs (*LLM-as-a-judge*) com rubricas determinísticas e controle de acesso baseado no princípio do privilégio mínimo (*least-privilege credential security*).
-* **Contratação:** 100% assíncrono e remoto mundial (Worldwide Remote). Sem escritórios físicos, com remuneração de US$ 140.000 a US$ 210.000/ano acrescida de opções sobre ações (ESOP) e verba para coworking e home office.
+### 2. Applied AI Engineer — Paires
+- **Link ATS Direto:** [Paires Ashby](https://jobs.ashbyhq.com/paires/4d2844ff-b108-490e-b22a-6f4f727a0f57) [1]
+- **Elegibilidade:** Remoto Internacional com inclusão formal e explícita do **Brasil** em suas faixas regionais.
+- **Remuneração:** **US$ 70.000 – US$ 140.000 / ano** (~US$ 5.800 – US$ 11.600 / mês) destinada especificamente a candidatos no Brasil.
+- **Análise Técnica:** A posição exige domínio de **Pydantic AI** e do **Claude Agent SDK**. O engenheiro construirá agentes de comunicação multicanal e motores de decisão com dados estruturados, operando esteiras de validação com dados sintéticos (*golden datasets*) e métricas de fidelidade factual com agentes avaliadores (*LLM-as-a-judge*).
 
-### 3. Belvo — Software Engineer - Applied AI
-* **ATS / Link Oficial:** [Ashby — Requisition 5724e5fc](https://jobs.ashbyhq.com/belvo/5724e5fc-93ed-45e4-9cb8-739bd9425d9d) [2]
-* **Escopo e Missão:** Integrar a esquadra de inteligência de dados da Belvo para transformar dados financeiros transacionais brutos de instituições bancárias e Open Finance em inteligência preditiva acionável para bancos, birôs de crédito e fintechs parceiras.
-* **Stack Tecnológico:** Python moderno, TypeScript, frameworks agênticos contemporâneos (Pydantic AI, LangGraph, Claude Agent SDK, Vercel AI SDK), implementações de servidores e clientes MCP, e suítes de avaliação automatizada de fidelidade contextual.
-* **Cultura e Liderança:** A liderança técnica da esquadra de IA da Belvo está alocada no Brasil (Santa Catarina), promovendo ambiente de colaboração nativo em português e espanhol, com remunerações de mercado entre R$ 184.000 e R$ 204.000 anuais mais bônus e equity.
+### 3. Senior Software Engineer, AI Engineer (Brazil) — TRM Labs
+- **Link ATS Direto:** [TRM Labs Ashby](https://jobs.ashbyhq.com/trm-labs/83ebea18-ce4b-47a9-bffc-a8432eb8c3a4) [8]
+- **Elegibilidade:** 100% Remoto no Brasil (com semanas de R&D presenciais periódicas internacionais 100% custeadas).
+- **Remuneração:** US$ 8.000 – US$ 12.000 / mês (faixa internacional sênior).
+- **Análise Técnica:** O papel exige sólida base de sistemas backend (Python/TypeScript) e bancos vetoriais de alto desempenho (pgvector, Pinecone, Redis). O foco é construir pipelines agênticos voltados à análise forense e identificação de padrões anômalos em bilhões de transações distribuídas em redes de blockchain.
 
-### 4. TRM Labs — Senior Software Engineer, AI Engineer (Brazil)
-* **ATS / Link Oficial:** [Ashby — Requisition 83ebea18](https://jobs.ashbyhq.com/trm-labs/83ebea18-ce4b-47a9-bffc-a8432eb8c3a4) [6]
-* **Escopo e Missão:** Construção de assistentes de inteligência investigativa em blockchain capazes de cruzar grafos transacionais complexos, identificar padrões de lavagem de capitais e gerar laudos periciais automáticos para governos e instituições financeiras internacionais.
-* **Stack Tecnológico:** Python, TypeScript/JavaScript, PostgreSQL com `pgvector`, Pinecone, Redis, orquestração de APIs fundacionais (Anthropic, OpenAI, Gemini) e IDEs agênticas com integração a ferramentas de busca em tempo real.
-* **Requisitos Operacionais:** Requer sobreposição mandatória de pelo menos 6 horas úteis com o fuso da Costa Oeste dos EUA (PST/PDT), plenamente compatível com o expediente da tarde e início da noite no Brasil (BRT).
+### 4. AI Engineer Corporativo — CI&T ([Job-31910] e [Job-32533])
+- **Links ATS Diretos:** [CI&T Job 31910](https://jobs.lever.co/ciandt/4a4bcedd-d08b-4aaa-ae8b-f57a7d1300bc) [2] e [CI&T Job 32533](https://jobs.lever.co/ciandt/7ddec477-3d2d-408d-adae-37757bc8d7e4) [3]
+- **Elegibilidade:** 100% Remoto no Brasil (contratação formal CLT com pacote completo de benefícios).
+- **Remuneração:** R$ 14.000 a R$ 25.000 / mês CLT (escalonada entre Pleno, Sênior e Master).
+- **Análise Técnica:** Foco em implementações corporativas em nuvem Microsoft Azure (Azure OpenAI Service, Azure AI Search, Azure AI Foundry, Cosmos DB). Envolve a construção de arquiteturas seguras de RAG corporativo, proteção contra injeção de prompts (*prompt injection*), governança com MLflow e garantia de conformidade com a LGPD e padrões setoriais restritivos.
 
-### 5. Articul8 AI — Staff Applied AI Researcher - Agentic Reasoning Systems (Brazil)
-* **ATS / Link Oficial:** [Ashby — Requisition b150cc13](https://jobs.ashbyhq.com/articul8/b150cc13-18bc-4210-9115-7969a1cf980d) [10]
-* **Escopo e Missão:** Posição de liderança técnica sênior (nível Staff) voltada ao desenvolvimento da arquitetura autônoma de raciocínio corporativo ModelMesh™ e do sistema de validação LLM-IQ™. O profissional lidera a decomposição de problemas analíticos complexos em tarefas distribuídas, resolução de incerteza probabilística e roteamento dinâmico entre múltiplos modelos e ferramentas.
-* **Stack Tecnológico:** Python, PyTorch, aprendizado profundo distribuído, grafos de conhecimento (*Knowledge Graphs*), RAG multimodal e esteiras de verificação formal para prevenir alucinações corporativas.
+### 5. Senior Backend AI Engineer — Truelogic
+- **Link ATS Direto:** [Truelogic Ashby](https://jobs.ashbyhq.com/truelogic/369ff628-82f4-4070-94f7-433d493f561f) [5]
+- **Elegibilidade:** 100% Remoto (Brasil / LATAM).
+- **Remuneração:** US$ 6.000 – US$ 9.000 / mês (modelo PJ dolarizado).
+- **Análise Técnica:** Requer desenvolvimento backend em Python e arquiteturas multiagente orientadas a grafos com **LangGraph** e **LangChain**, agentes de voz e automações assíncronas com banco de dados vetoriais e mensageria em tempo real.
+
+### 6. AI Engineer (MCP & Multi-Agent) — Jobgether
+- **Link ATS Direto:** [Jobgether Lever](https://jobs.lever.co/jobgether/a5516c43-5f12-4341-9583-24fc8dc17727) [7]
+- **Elegibilidade:** Remoto a partir do Brasil.
+- **Remuneração:** US$ 5.500 – US$ 8.500 / mês.
+- **Análise Técnica:** Destaca-se pela demanda em construir e hospedar servidores e clientes do **Model Context Protocol (MCP)**, arquiteturas multiagente (*Agent-to-Agent* - A2A) e interfaces seguras de ferramentas integradas a assistentes modernos (Cursor, Claude Code).
+
+### 7. Junior Applied AI Engineer — Bask Health
+- **Link ATS Direto:** [Bask Health Workable](https://apply.workable.com/bask-health-1/j/B5B71C8A22) [6]
+- **Elegibilidade:** Remoto (Brasil, Estados Unidos, Argentina, Espanha).
+- **Remuneração:** US$ 3.000 – US$ 4.500 / mês.
+- **Análise Técnica:** Uma das poucas oportunidades internacionais formais acessíveis a engenheiros no início de carreira em IA (1 a 2 anos de experiência). Foca em TypeScript e Python para consumo de APIs de modelos fundacionais, validação estruturada de saídas e adoção intensiva de ferramentas de desenvolvimento auxiliadas por IA.
+
+### 8. Senior AI Platform Engineer — Wellhub (Gympass)
+- **Link ATS Direto:** [Wellhub Greenhouse](http://job-boards.greenhouse.io/gympass/jobs/8539560002) [10]
+- **Elegibilidade:** Remoto em todo o território nacional (CLT).
+- **Remuneração:** R$ 22.000 – R$ 28.000 / mês CLT + Ações/Equity + Acesso Gold+ Gympass.
+- **Análise Técnica:** Posição sênior de plataforma e infraestrutura, encarregada de construir o ecossistema interno de dados e IA. Demanda domínio de **Kubeflow**, **Spark-on-Kubernetes**, **Feast** (feature store) e arquiteturas escaláveis para suportar tanto modelos preditivos tradicionais quanto esteiras modernas de LLMs em produção.
 
 ---
 
 ## Required Skills & Tech Stack
 
-A análise combinada dos requisitos dos dezesseis contratantes ativos revela uma clara convergência técnica. O mercado superou as experimentações isoladas e exige um profissional com sólida bagagem em engenharia de software tradicional, enriquecida por competências avançadas em sistemas agênticos.
+A análise cruzada das descrições de cargo em 2025/2026 revela um padrão claro de expectativas técnicas que distanciam o Engenheiro de IA Aplicada de um desenvolvedor backend comum:
 
 ```
-+---------------------------------------------------------------------------------------+
-|                              ARQUITETURA DE IA APLICADA                               |
-+---------------------------------------------------------------------------------------+
-|  [Camada de Aplicação]     Next.js / TypeScript, FastAPI, React, SSE Streaming       |
-|  [Orquestração Agêntica]   LangGraph, Pydantic AI, Claude Agent SDK, Letta (MemGPT)   |
-|  [Protocolo de Contexto]   Model Context Protocol (MCP - Anthropic Tool Standard)    |
-|  [Avaliação & Evals]       Langfuse, Ragas, Arize Phoenix, LLM-as-a-Judge Rubrics    |
-|  [Camada de Recuperação]   pgvector, Pinecone, Qdrant, BM25 + Dense Hybrid Search     |
-|  [Infraestrutura & Nuvem]  Kubernetes, Docker, AWS Bedrock, GCP Vertex AI, Go/Python  |
-+---------------------------------------------------------------------------------------+
++--------------------------------------------------------------------------+
+|                  PILHA TECNOLÓGICA DE APPLIED AI (2025/2026)             |
++--------------------------------------------------------------------------+
+|  Linguagens Centrais   | Python (Async, Pydantic, FastAPI), TypeScript/Node |
+|  Frameworks Agênticos  | LangGraph, Pydantic AI, CrewAI, Claude Agent SDK  |
+|  Protocolos & Conectores| Model Context Protocol (MCP), REST, WebSockets    |
+|  Bancos Vetoriais      | pgvector, Pinecone, Qdrant, Milvus, Azure Search |
+|  Serviço & Otimização  | vLLM, TensorRT-LLM, LiteLLM, Ollama, AWQ/FP8      |
+|  Avaliação & LLMOps    | Ragas, DeepEval, Langfuse, Arize Phoenix, MLflow  |
+|  Cloud & Infraestrutura| AWS (Bedrock/SageMaker), Azure AI, GCP Vertex AI  |
++--------------------------------------------------------------------------+
 ```
 
-### 1. Orquestração de Agentes e Grafos de Estado
-Pipelines lineares simples de prompt-resposta foram quase inteiramente substituídos por **fluxos agênticos com gerenciamento de estado (*stateful agent loops*)**. Frameworks como **LangGraph**, **Pydantic AI** e o **Claude Agent SDK** destacam-se por permitir a modelagem de agentes como grafos cíclicos direcionados, dotados de persistência de memória de curto e longo prazo (utilizando bibliotecas como Letta/MemGPT), capacidades de auto-recuperação após falhas de execução de ferramentas (*error correction*) e verificação reflexiva antes da emissão de respostas ao usuário final.
+### 1. Arquiteturas Agênticas e Sistemas Orientados a Estado
+Os contratantes exigem domínio de loops agênticos cíclicos com persistência de estado. Frameworks como **LangGraph** e **Pydantic AI** tornaram-se o padrão da indústria para substituir encadeamentos lineares frágeis. O candidato deve saber desenhar mecanismos de reflexão, autocorreção, chamadas de funções determinísticas (*tool calling*) e saídas estritamente tipadas.
 
-### 2. O Padrão Model Context Protocol (MCP)
-Criado como protocolo aberto pela Anthropic e adotado de forma generalizada nas novas posições (conforme evidenciado nos requisitos da Superhuman [1], Belvo [2], INFUSE [3], Reflow [5], Supabase [7] e Artefact [15]), o **Model Context Protocol (MCP)** converteu-se no padrão ouro para conectar modelos de linguagem a ferramentas corporativas, bancos de dados e serviços externos. O engenheiro moderno deve dominar a criação de servidores e clientes MCP, implementação de autenticação segura via tokens de privilégio mínimo e encapsulamento de APIs legadas em interfaces de descoberta semântica.
+### 2. Protocolos de Integração: Model Context Protocol (MCP)
+Com o advento do MCP (iniciativa encabeçada pela Anthropic), cresceu substancialmente a busca por engenheiros capazes de criar servidores MCP seguros para conectar modelos de linguagem a bancos de dados relacionais, repositórios de código e APIs corporativas, viabilizando o uso padronizado de ferramentas por múltiplos agentes [7].
 
-### 3. Recuperação Vetorial Avançada e Busca Híbrida
-A arquitetura RAG contemporânea exige abordagens substancialmente mais elaboradas do que o fatiamento uniforme de textos (*chunking* linear):
-* **Busca Híbrida (Hybrid Search):** Combinação de recuperação léxica esparsa (BM25 / SPLADE) com recuperação semântica densa (vetores gerados por modelos como `text-embedding-3-large` ou `Voyage-AI`).
-* **Re-classificação Semântica (*Re-ranking*):** Utilização de modelos de *cross-encoder* (tais como Cohere Rerank ou BGE-Reranker) para reordenar os fragmentos recuperados antes da injeção no contexto do prompt, maximizando a relevância e minimizando a poluição de contexto.
-* **Bancos de Dados Especializados:** Predomínio prático do `pgvector` em instâncias PostgreSQL transacionais (evitando a proliferação desnecessária de silos de dados), complementado por soluções escaláveis como Pinecone, Qdrant, Milvus e TurboPuffer para índices que atingem dezenas de milhões de nós vetoriais.
+### 3. Avaliação Rigorosa (*LLM Evals*) e Observabilidade
+O teste unitário na era da IA generativa baseia-se em *evals*. Empresas esperam que o engenheiro crie *golden datasets*, implemente métricas de fidelidade factual (*faithfulness*), relevância de contexto e assertividade de respostas utilizando frameworks como **Ragas** e **DeepEval**, rastreando custos por milhão de tokens e desvios de alucinação via **Langfuse** ou **Arize Phoenix**.
 
-### 4. Engenharia de Avaliação (*Evals*) e Observabilidade Contínua
-A natureza estocástica dos modelos exige rigor metodológico na avaliação de regressão de qualidade. Sistemas corporativos não podem ir a produção sem suítes formais de testes:
-* **Frameworks de Observabilidade:** Implantação de soluções de rastreamento distribuído como **Langfuse**, **Arize Phoenix**, **OpenTelemetry** e **MLflow**, capturando a cadeia completa de chamadas de ferramentas, latência por etapa e consumo exato de tokens.
-* **Métricas Determinísticas e Sintéticas:** Aplicação de frameworks como **Ragas** e **TruLens** para aferição quantitativa de fidelidade de contexto (*faithfulness*), relevância de resposta (*answer relevance*) e detecção de fuga de contexto (*hallucination score*).
-* **Esteiras de Integração Contínua (CI/CD):** Bloqueio de deploys em caso de quebra de pontuação em *datasets dourados* (*golden test suites*), garantindo que alterações de prompts, migrações de modelos ou mudanças em esquemas de bancos não degradem a performance operacional.
-
-### 5. Fundamentos de Backend e Infraestrutura Distribuída
-Proficiência em **Python** assíncrono (FastAPI, Pydantic, asyncio) aliada a linguagens de alto desempenho e baixa latência como **Go** ou **TypeScript** (Node.js / Edge Runtime). Experiência prática em conteinerização com Docker, orquestração com Kubernetes, filas de mensagens orientadas a eventos (Kafka, RabbitMQ, Redis Streams) e consumo de gateways corporativos de IA (AWS Bedrock, Azure OpenAI, GCP Vertex AI).
+### 4. Engenharia de RAG Avançado
+O modelo ingênuo de fatiamento (*naive chunking*) e busca por similaridade de cosseno foi superado. O mercado exige:
+- Busca híbrida (combinação de densa com esparsa via BM25/SPLADE);
+- Reranqueamento por modelos *cross-encoder* (Cohere Rerank, BGE-Reranker);
+- *Contextual retrieval* e recuperação hierárquica/recursiva de documentos;
+- *Semantic caching* para redução de latência e consumo de cota de API.
 
 ---
 
 ## Compensation & Location Notes
 
-A remuneração de profissionais de IA no mercado remoto apresenta forte correlação com a jurisdição contratual da contratante, a complexidade técnica do escopo e o enquadramento fiscal acordado. Para o engenheiro brasileiro trabalhando a partir do Brasil, a compreensão da mecânica financeira, tributária e cambial é determinante para a tomada de decisão profissional.
+### 1. Faixas de Remuneração Praticadas (USD vs. CLT)
 
-### Faixas Salariais de Mercado
+| Nível de Senioridade | Mercado Internacional (USD / mês) | Equivalente BRL Bruto (R$ 5,50 - 6,00) | Mercado Nacional (CLT / mês) |
+| :--- | :--- | :--- | :--- |
+| **Junior Applied AI** | US$ 3.000 – US$ 4.500 | R$ 16.500 – R$ 27.000 | R$ 8.000 – R$ 12.000 |
+| **Mid-Level Applied AI** | US$ 4.000 – US$ 6.500 | R$ 22.000 – R$ 39.000 | R$ 13.000 – R$ 17.000 |
+| **Senior Applied AI** | US$ 6.500 – US$ 10.000 | R$ 35.750 – R$ 60.000 | R$ 18.000 – R$ 25.000 |
+| **Staff / Lead AI** | US$ 10.000 – US$ 14.000+ | R$ 55.000 – R$ 84.000+ | R$ 26.000 – R$ 35.000+ |
 
-| Nível de Senioridade / Modelo | Faixa Anual (USD / BRL) | Faixa Mensal Líquida Equivalente (BRL aproximada)* |
-| :--- | :--- | :--- |
-| **Mid-Level Applied AI Engineer (PJ B2B)** | US$ 50.000 – US$ 85.000 / ano | R$ 20.000 – R$ 35.000 / mês |
-| **Senior AI Engineer (PJ B2B / Contractor)** | US$ 85.000 – US$ 140.000 / ano | R$ 35.000 – R$ 60.000 / mês |
-| **Lead / Staff AI Architect (Global Remote)** | US$ 140.000 – US$ 210.000 / ano | R$ 60.000 – R$ 90.000+ / mês |
-| **Corporativo Nacional / Multinacional (CLT)** | R$ 160.000 – R$ 288.000 / ano | R$ 10.000 – R$ 18.000 / mês + Benefícios CLT |
+*(Dados consolidados a partir de benchmarks internacionais do setor e relatórios de recrutamento nearshore [16, 18, 22]).*
 
-*\*Conversão calculada com base em taxas cambiais de mercado e otimização fiscal via Simples Nacional / Lucro Presumido.*
+### 2. Estrutura Tributária Brasileira: PJ e Exportação de Serviços
 
-### Modalidades Contratuais para Brasileiros
+A prestação de serviços de desenvolvimento de software e IA para o exterior como Pessoa Jurídica (PJ) usufrui de benefícios fiscais altamente favoráveis na legislação brasileira [20, 21]:
 
-#### 1. Prestador de Serviços Internacional (PJ / Independent Contractor)
-É o regime predominante em contratações por startups e empresas internacionais (ex.: INFUSE [3], Reflow [5], Azumo [8], Katapult Labs [9], Muttdata [13], Arena.im [14], Workana Enterprise [16]). O profissional formaliza a relação jurídica por meio de uma Pessoa Jurídica constituída no Brasil (geralmente uma Sociedade Limitada Unipessoal – SLU). A cada ciclo de pagamento (quinzenal ou mensal), emite-se um *Invoice* comercial acompanhado de uma Nota Fiscal de Serviços Eletrônica (NFS-e) de exportação de serviços de tecnologia.
+- **Simples Nacional e a Regra do Fator R:**
+  Serviços de tecnologia (CNAE 6201-5/01) são enquadrados originalmente no Anexo V (alíquota inicial de 15,5%). Contudo, ao manter uma folha de pagamento de pró-labore igual ou superior a 28% do faturamento bruto (*Fator R* $\ge$ 0,28), a empresa migra para o **Anexo III**, cuja alíquota nominal parte de 6%. O profissional retira 28% como pró-labore (recolhendo 11% de INSS limitado ao teto previdenciário e o IRPF progressivo), enquanto os 72% restantes são distribuídos como lucros totalmente isentos.
+- **Desoneração na Exportação (Isenção de PIS, COFINS e ISS):**
+  Nos termos da Lei Complementar 123/2006 (art. 18, § 4º-A, IV) e da Lei Complementar 116/2003 (art. 2º, I), quando os serviços intelectuais de TI são prestados para contratante no exterior e o resultado material se verifica fora do Brasil, há **isenção total de PIS, COFINS e ISS**. Para assegurar a não incidência do ISS municipal, prefeituras como São Paulo (Parecer Normativo SF/SUREM nº 02/2016) exigem comprovação de que o resultado foi efetivamente usufruído pelo tomador estrangeiro no exterior. No Simples Nacional (Anexo III), a exclusão desses tributos reduz a alíquota efetiva do DAS para cerca de **3,05% a 4,38%** nas primeiras faixas de faturamento [20].
+- **Ponto de Equilíbrio e Lucro Presumido:**
+  Para faturamentos superiores a ~US$ 7.000 – US$ 8.000 mensais (acima de R$ 40.000/mês), a exigência de recolher pró-labore em 28% no Simples Nacional pode gerar uma carga de IRPF sobre a pessoa física que torna o **Lucro Presumido** mais vantajoso. No Lucro Presumido, a exportação de serviços mantém a desoneração de PIS (0,65%), COFINS (3,0%) e ISS (2% a 5%), incidindo apenas IRPJ (15% + adicional de 10% sobre o excedente) e CSLL (9%) sobre a presunção legal de 32%, resultando em uma alíquota federal efetiva total de **~7,68% a 8,20%**, sem a obrigação legal de pró-labore em 28% [21].
+- **Perspectiva da Reforma Tributária (EC 132/2023):**
+  A transição para o novo modelo de IVA dual (IBS e CBS) mantém o **Princípio da Tributação no Destino**, garantindo que as exportações de serviços de tecnologia permaneçam imunes a tributos sobre consumo, assegurando previsibilidade de longo prazo para os engenheiros brasileiros.
+- **Formulário W-8BEN-E e Retenção nos EUA:**
+  Os contratantes americanos exigem o preenchimento do formulário da Receita Federal americana (IRS) **Form W-8BEN-E** (para a PJ brasileira). Conforme a seção 862(a)(3) do *Internal Revenue Code*, serviços realizados fisicamente fora dos EUA são classificados como *foreign-source income*, garantindo **0% de retenção na fonte** (*withholding tax*) em solo norte-americano [23].
+- **Câmbio e IOF:**
+  A liquidação de ordens de pagamento do exterior via fintechs especializadas (Husky/Nomad, Remessa Online, Wise, Banco Inter) incorre em alíquota de **IOF de apenas 0,38%** para a conta bancária PJ, com spreads cambiais reduzidos entre 0,5% e 1,2%.
 
-#### 2. Employer of Record (EOR)
-Adotado por empresas com políticas estruturadas de retenção que desejam oferecer garantias estatutárias locais (ex.: Superhuman [1], Belvo [2], TRM Labs [6]). O vínculo é intermediado por plataformas globais de folha de pagamento (tais como Deel, Remote ou Oyster), que atuam como empregadoras legais perante a legislação trabalhista brasileira (CLT). O profissional conta com FGTS, 13º salário, férias remuneradas acrescidas de 1/3 e recolhimento previdenciário do INSS, embora a carga tributária recaia sobre a tabela progressiva do Imposto de Renda de Pessoa Física (IRPF), que atinge a alíquota marginal de 27,5%.
+### 3. Dinâmica de Fuso Horário (BRT vs. ET e PT)
 
-#### 3. CLT Direta em Subsidiária Local
-Modelo empregado por corporações com presença jurídica estabelecida no Brasil (ex.: AB InBev / BEES [12], Artefact [15]). Além do salário-base registrado em carteira, inclui pacotes de benefícios competitivos compostos por plano de saúde e odontológico de primeira linha, vale-refeição/alimentação substancial (frequentemente R$ 1.200 a R$ 2.000 mensais), previdência privada com contrapartida patronal (*matching*), bônus por metas (*PPR / PLR*) e acesso a plataformas corporativas de bem-estar (Wellhub/Gympass).
-
-### Planejamento Tributário e Eficiência Fiscal (PJ no Brasil)
-
-Para quem opta pelo modelo de Contractor B2B, o planejamento tributário proporciona expressiva vantagem financeira sobre os rendimentos:
-
-* **Incentivo Fiscal na Exportação de Serviços:** A legislação tributária brasileira desonera a exportação de serviços de software e processamento de dados cujo resultado se verifique no exterior, isentando a receita do PIS, da COFINS e, na esmagadora maioria dos municípios brasileiros, do Imposto Sobre Serviços (ISS).
-* **O Mecanismo do Fator R (Simples Nacional):** Serviços de desenvolvimento de software e inteligência artificial encontram-se originariamente sujeitos ao Anexo V do Simples Nacional, cuja alíquota nominal inicia-se em gravosos 15,5%. Contudo, mediante a aplicação do **Fator R** — que exige que a folha de pagamento e o pró-labore do sócio representem no mínimo 28% da receita bruta auferida —, a empresa migra para o **Anexo III**, cuja alíquota efetiva líquida de impostos para a exportação inicia-se em aproximadamente **6%** a **9%**.
-* **Transição para o Lucro Presumido:** Quando o faturamento anual supera as faixas mais vantajosas do Simples Nacional (acima de R$ 300.000 a R$ 500.000 anuais), a transição para o regime de Lucro Presumido fixa a tributação federal consolidada (IRPJ, CSLL e adicionais) entre **10,88%** e **14,53%**, permitindo a distribuição do restante do faturamento aos sócios sob a forma de dividendos e lucros totalmente isentos de imposto de renda.
-* **Operações Cambiais e IOF:** As remessas em dólares americanos ou euros liquidadas por bancos de câmbio digitais (como Husky/Nomad, Remessa Online, Trace Finance ou BS2) incorrem em Imposto sobre Operações Financeiras (IOF) de apenas **0,38%** para ingressos em contas corporativas PJ, com *spreads* médios competitivos entre 0,5% e 1,2%.
-
-### Compatibilidade de Fuso Horário (BRT / UTC-3)
-
-A localização temporal do Brasil estabelece condições operacionais favoráveis quando comparada à de competidores em outras geografias emergentes:
-* **Costa Leste dos EUA (EST / EDT):** O fuso brasileiro opera com apenas 1 a 2 horas à frente do horário de Nova York e Miami, possibilitando uma sobreposição de 6 a 7 horas de expediente síncrono.
-* **Costa Oeste dos EUA (PST / PDT):** O horário de Brasília opera de 4 a 5 horas à frente de polos como San Francisco e Seattle. Reuniões de alinhamento e cerimônias de arquitetura concentram-se confortavelmente no início da tarde do profissional brasileiro (das 13:00 às 18:00 BRT), permitindo manhãs livres para trabalho focado e desenvolvimento profundo (*deep work* assíncrono).
-* **Europa (CET / WET):** O Brasil posiciona-se de 3 a 5 horas atrás do horário de capitais europeias como Londres, Berlim e Amsterdã, cobrindo integralmente o segundo bloco de trabalho europeu.
+O Brasil encontra-se no fuso de Brasília (**BRT, UTC-3**) durante o ano todo:
+- **Costa Leste dos EUA (EST/EDT):** Durante o horário de verão americano (março a novembro), o fuso de Nova York fica em EDT (UTC-4), situando o Brasil **apenas 1 hora à frente**. No inverno (EST, UTC-5), a diferença é de 2 horas. Isso permite colaboração síncrona completa durante 100% do expediente comercial.
+- **Costa Oeste dos EUA (PST/PDT):** Com uma defasagem de 4 horas (PDT, UTC-7) ou 5 horas (PST, UTC-8), o engenheiro brasileiro desfruta de um bloco matutino ininterrupto de 4 horas de foco profundo (*deep work*), seguido de 4 a 5 horas de trabalho síncrono com os times da Califórnia e de Washington [19].
 
 ---
 
 ## Application Strategy for Brazilian Candidates
 
-A conquista de uma posição remota internacional em IA Aplicada exige uma estratégia de posicionamento técnico que transcenda as candidaturas genéricas. Candidatos que aplicam apenas com currículos convencionais competem em desvantagem contra centenas de concorrentes globais. Os seguintes pilares constituem diferenciais definitivos:
+Para maximizar a conversão em processos seletivos remotos nos Estados Unidos e na Europa, profissionais brasileiros devem adotar uma abordagem intencional de diferenciação:
 
-### 1. Adequação Curricular ao Padrão Americano e Sistemas ATS
-* **Formato Sintético de 1 a 2 Páginas:** Estrutura limpa, em inglês impecável, sem fotografia, estado civil, idade ou endereço postal completo.
-* **Impacto Mensurável (Fórmula XYZ do Google):** Em vez de listar responsabilidades passivas, descreva realizações concretas: *"Reduziu a latência p99 de 1.800 ms para 320 ms e cortou o consumo de tokens em 42% ao projetar um pipeline híbrido de busca vetorial com pgvector e semântica de cache com Redis."*
-* **Alinhamento a Palavras-chave de IA:** O algoritmo de triagem dos ATS (Ashby, Greenhouse, Lever) precisa identificar termos essenciais: *Model Context Protocol (MCP), State Machine / LangGraph, Guardrails, LLM-as-a-judge, Function Calling, Async Python, pgvector, Vector Indexing, Prompt Caching*.
+### 1. Otimização de Perfil e Posicionamento Vocabular
+- Abandone títulos genéricos como *"Software Developer"* ou *"Full Stack Engineer"*. Utilize títulos direcionados nos perfis do LinkedIn e no cabeçalho do currículo: **"Applied AI Engineer | LLM Systems & Agentic Workflows"**.
+- Inclua termos técnicos indexáveis nos filtros de busca dos recrutadores: `LangGraph`, `Model Context Protocol (MCP)`, `Hybrid RAG`, `Evaluation Suites (Ragas/DeepEval)`, `vLLM`, `Pydantic AI`.
 
-### 2. Portfólio de Engenharia de IA Verificável no GitHub
-* **Repositórios com Código de Produção:** Engenheiros de destaque mantêm repositórios públicos contendo arquiteturas agênticas completas, devidamente instrumentadas com testes unitários (pytest), arquivos `docker-compose.yml`, documentação arquitetural (`README.md` com diagramas de fluxo) e esteiras de CI/CD via GitHub Actions.
-* **Servidores e Extensões MCP:** Construir e publicar no GitHub um servidor MCP customizado capaz de conectar um LLM a um banco de dados real ou a uma API pública do ecossistema latino-americano (como a API do Banco Central ou dados abertos do governo brasileiro) comprova domínio da tecnologia antes da primeira entrevista.
-* **Projetos com Demonstração Pública (*Live Demos*):** Aplicações funcionais hospedadas na nuvem (Vercel, Hugging Face Spaces ou Railway) que exibem respostas em tempo real via *Server-Sent Events* (SSE) e validação de esquemas JSON estruturados causam impacto imediato nas equipes de recrutamento técnico.
+### 2. Prova de Trabalho Pública (*Proof of Work*)
+- Os processos seletivos de ponta priorizam código em produção e repositórios vivos. Mantenha no GitHub projetos demonstrando:
+  - Um servidor e cliente MCP funcional integrado a uma API real;
+  - Um pipeline de RAG avaliado ponta a ponta com relatórios de métricas de recuperação e geração;
+  - Um benchmark de custo e latência comparando modelos abertos (Llama 3.1, Qwen 2.5) rodando em vLLM versus APIs comerciais (Claude 3.5 Sonnet, GPT-4o).
 
-### 3. Fluência Comunicacional Técnica e Cultura Assíncrona
-* **Comunicação Concisa em Inglês Técnico (Nível C1/C2):** O trabalho remoto global demanda capacidade de articulação precisa de decisões de arquitetura de software por meio de documentos textuais claros (*Request for Comments* – RFCs e especificações técnicas de design). A assertividade e clareza na exposição de prós e contras (*trade-offs*) em inglês técnico são determinantes para a contratação em cargos de senioridade elevada.
-* **Comportamento Autônomo e Orientado a Resultados:** Startups do hemisfério norte esperam que engenheiros seniores operem sem supervisão microgerencial contínua, atuando como verdadeiros donos de produtos técnicos (*product-minded engineers*).
+### 3. Domínio de Modelos Locais e Nuances do Português Brasileiro
+- Candidatos que dominam a dinâmica de modelos nacionais, como o **Sabiá-3 da Maritaca AI** (desenvolvido no Brasil e com desempenho superior a modelos de fronteira em dezenas de benchmarks de exames brasileiros como OAB, POSCOMP e ENEM), possuem um forte argumento técnico para empresas globais que expandem soluções para o mercado latino-americano [24, 25].
+- Evidencie a compreensão da **taxa de tokenização** (*token tax*): explicar como o vocabulário em português gera até 50% a 100% mais tokens em modelos treinados primariamente em inglês, e propor soluções com modelos multilíngues ou tokenizadores otimizados, demonstra maturidade sênior em engenharia de custos.
 
-### 4. Construção de Rede de Contatos Ativa no LinkedIn
-* **Engajamento com Líderes de Engenharia:** Em vez de submeter candidaturas apenas via botão de candidatura rápida, identifique o *Engineering Manager*, *Director of AI* ou *Tech Lead* responsável pela vaga no LinkedIn. Envie uma mensagem direta e objetiva demonstrando familiaridade com os desafios técnicos da empresa:
-  > *"Olá [Nome]. Analisei a abertura de AI Engineer na [Empresa] e acompanho o desafio de vocês em orquestração agêntica de baixa latência. Desenvolvi recentemente uma arquitetura de cache semântico com pgvector que reduziu custos de inferência em 35% e adoraria discutir como essa experiência pode acelerar o roadmap do time de IA."*
-* **Presença em Comunidades Técnicas Globais:** Participação ativa em servidores do Discord de ferramentas de referência (Anthropic Developer, LangChain, Supabase, LlamaIndex, Latent Space) e redes de desenvolvedores brasileiros no exterior.
+### 4. Estratégia Direta de Prospecção
+- Em vez de aplicar exclusivamente por agregadores genéricos com milhares de candidatos, monitore os quadros diretos de vagas nos ATSs preferidos por startups de inteligência artificial:
+  - `jobs.ashbyhq.com`
+  - `job-boards.greenhouse.io`
+  - `jobs.lever.co`
+- Cadastre-se em plataformas especializadas na colocação de talentos pré-avaliados da América Latina com contratos diretos em moeda estrangeira, como Revelo [26], Terminal.io [27] e Teilur Talent [28].
 
 ---
 
 ## Sources
 
-[1] Superhuman Platform Inc. — AI Engineer (Superhuman Mail) [Ashby]: https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/b10a5c44-00a5-4887-879f-05c795d5660b  
-[2] Belvo — Software Engineer - Applied AI [Ashby]: https://jobs.ashbyhq.com/belvo/5724e5fc-93ed-45e4-9cb8-739bd9425d9d  
-[3] INFUSE — Senior AI Engineer (Remote, Contract) [Greenhouse]: https://job-boards.greenhouse.io/infuse/jobs/4735479005  
-[4] Acumen — AI Product Engineer, Acumen Academy (12 Month Contract) [Greenhouse]: https://job-boards.greenhouse.io/acumen/jobs/8972010002  
-[5] Reflow — Lead AI Engineer [Ashby]: https://jobs.ashbyhq.com/reflow/cd4b3752-b07d-4c33-acb3-169a3562d71a  
-[6] TRM Labs — Senior Software Engineer, AI Engineer (Brazil) [Ashby]: https://jobs.ashbyhq.com/trm-labs/83ebea18-ce4b-47a9-bffc-a8432eb8c3a4  
-[7] Supabase — AI Platform Engineer [Ashby]: https://jobs.ashbyhq.com/supabase/3b5d54ca-741b-45ac-bd3f-31605a0d3541  
-[8] Azumo — AI Engineer (Generative AI and Agents) [Workable]: https://apply.workable.com/azumo/j/37A90941C3  
-[9] Katapult Labs — Senior Full-Stack Engineer with AI/LLM Product Experience [Ashby]: https://jobs.ashbyhq.com/katapult-labs/39dfc820-40c4-4fe9-99fb-9aebbc16ce77  
-[10] Articul8 AI — Staff Applied AI Researcher - Agentic Reasoning Systems (Brazil) [Ashby]: https://jobs.ashbyhq.com/articul8/b150cc13-18bc-4210-9115-7969a1cf980d  
-[11] DistantJob — Applied AI Engineer [Greenhouse]: https://job-boards.greenhouse.io/distantjob/jobs/8941192002  
-[12] AB InBev / BEES (Growth Group) — AI Engineer [Greenhouse]: https://job-boards.greenhouse.io/abinbev/jobs/8868234002  
-[13] Muttdata — AI Engineer - kf [Lever]: https://jobs.lever.co/muttdata/46f78eef-820a-437a-ae14-f70a460d4fc6  
-[14] Arena.im — AI Engineer [Greenhouse]: https://job-boards.greenhouse.io/arenaim/jobs/4740889005  
-[15] Artefact — AI Applied Engineer [Greenhouse]: https://job-boards.greenhouse.io/artefactlinkedin/jobs/8958018002  
-[16] Workana Enterprise — AI Engineer (Generative AI & Enterprise Systems) [Workable]: https://apply.workable.com/workana-premium/j/E879A5DC27
+[1] Paires Applied AI Engineer Application (Ashby ATS): https://jobs.ashbyhq.com/paires/4d2844ff-b108-490e-b22a-6f4f727a0f57  
+[2] CI&T [Job-31910] AI Engineer, Brazil (Lever ATS): https://jobs.lever.co/ciandt/4a4bcedd-d08b-4aaa-ae8b-f57a7d1300bc  
+[3] CI&T [Job-32533] Senior - AI Engineer, Brazil (Lever ATS): https://jobs.lever.co/ciandt/7ddec477-3d2d-408d-adae-37757bc8d7e4  
+[4] StackBlitz Bolt.new Senior Applied AI Engineer (Greenhouse ATS): https://job-boards.greenhouse.io/stackblitz/jobs/4005254009  
+[5] Truelogic Senior Backend AI Engineer - Python + LangChain/LangGraph (Ashby ATS): https://jobs.ashbyhq.com/truelogic/369ff628-82f4-4070-94f7-433d493f561f  
+[6] Bask Health Junior Applied AI Engineer (Workable ATS): https://apply.workable.com/bask-health-1/j/B5B71C8A22  
+[7] Jobgether AI Engineer - MCP & Multi-Agent (Lever ATS): https://jobs.lever.co/jobgether/a5516c43-5f12-4341-9583-24fc8dc17727  
+[8] TRM Labs Senior Software Engineer, AI Engineer - Brazil (Ashby ATS): https://jobs.ashbyhq.com/trm-labs/83ebea18-ce4b-47a9-bffc-a8432eb8c3a4  
+[9] Awesome Motive AI Engineer (Workable ATS): https://apply.workable.com/awesomemotive/j/EAE33061D1  
+[10] Wellhub (Gympass) Senior AI Platform Engineer - Brazil (Greenhouse ATS): http://job-boards.greenhouse.io/gympass/jobs/8539560002  
+[11] Nearsure (1336) Software & AI Engineer - LATAM Remote (Greenhouse ATS): https://job-boards.greenhouse.io/nearsure/jobs/5026369007  
+[12] Parser Senior Full Stack AI Engineer (BambooHR ATS): https://parser.bamboohr.com/careers/535  
+[13] Digibee Inc. AI Engineer Specialist - Brazil Remote (Greenhouse ATS): https://boards.greenhouse.io/digibeeinc/jobs/4638402005  
+[14] Lifted (an Upwork Company) #104 - AI Software Engineer (SmartRecruiters ATS): https://jobs.smartrecruiters.com/LiftedanUpworkCompany/3743990014972357--104-ai-software-engineer  
+[15] Shae Group Tech Lead - Platform Architect & Applied AI (Workable ATS): https://apply.workable.com/shae-group/j/116BEEDFE9  
+[16] GoGloby Insights - Applied AI Engineer Average Salary and Global Salary Trends: https://gogloby.com/insights/applied-ai-engineer-average-salary  
+[17] Insight Crunch - Guia de Carreira do Engenheiro Brasileiro na Era da IA: https://insightcrunch.com/2026/03/26/guia-carreira-engenheiro-brasileiro-era-ia-2026  
+[18] Simera.io - AI Engineer Salaries in LATAM: What US Startups Should Expect: https://simera.io/blog/ai-engineer-salaries-in-latam-what-us-startups-should-expect  
+[19] NeuronHire - How to Hire Engineers From Brazil: Timezone Benefits & Cultural Fit: https://www.neuronhire.com/blog/hire-engineers-from-brazil  
+[20] Recebo Fora - Fator R no Simples Nacional e Isenção de PIS/COFINS/ISS na Exportação de Serviços: https://recebofora.com/fator-r-simples-nacional  
+[21] EXT Contabilidade - SaaS e Serviços de TI para o exterior: tributação PJ: https://extcontabilidade.com.br/blog/posts/saas-exterior-simples-nacional  
+[22] Mismo Team - AI Engineer Rates LATAM: Salary & Nearshore Hiring Guide: https://mismo.team/ai-engineer-rates-latam-salary-cost-guide  
+[23] Mistrello Assessoria - W-8BEN-E: Guia de Preenchimento para Empresa Brasileira e 26 U.S.C. § 862: https://mistrelloassessoria.com.br/insights/w-8ben-e-como-preencher-empresa-brasileira  
+[24] Envisioning / Wintermute - Portuguese-Language Foundation Models (Sabiá-3 & Maritaca AI): https://www.envisioning.com/research/wintermute/brazil__portuguese-language-foundation-models-sabia  
+[25] Arte Vision AI - Sabiá-3 da Maritaca AI: Modelo Brasileiro que Supera GPT-4o em Exames Nacionais: https://artevisionai.com.br/sabia%E2%80%913-da-maritaca-ai-o-modelo-de-ia-brasileiro-que-supera-o-gpt%E2%80%914o-em-exames-nacionais  
+[26] Revelo - Hire Pre-Vetted AI Developers Based in Latin America: https://www.revelo.com/language-skill/hire-ai-developers-latin-america  
+[27] Terminal.io - Hire Remote AI Fluent Developers in Latin America: https://www.terminal.io/hiring-markets/latam  
+[28] Teilur Talent Insights - LATAM Blockchain & AI Engineer Salaries: https://www.teilurtalent.com/insights/latam-blockchain-ai-engineer-salaries-2026
